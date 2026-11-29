@@ -1,0 +1,11 @@
+# Normalize text files to LF in the repository; keep PowerShell scripts
+# CRLF-friendly on Windows checkouts and treat binary assets as binary.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.jpg binary
+*.ttf binary
+*.otf binary
+*.zip binary
+*.mp4 binary
+*.wav binary

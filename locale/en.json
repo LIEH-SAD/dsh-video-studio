@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Video studio",
+    "description": "Turn storyboard JSON into a rendered MP4 with mixed audio and three cover images.",
+    "detail": "docs/DETAIL.md"
+  }
+}

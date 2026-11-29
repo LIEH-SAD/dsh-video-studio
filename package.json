@@ -1,0 +1,54 @@
+{
+  "name": "dsh-video-studio",
+  "version": "0.1.0",
+  "description": "Storyboard JSON to a finished video: paper-style frames, audio mix, and covers, exposed as DeepSeek Harness tools.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "engine",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "check": "node --check index.js",
+    "demo": "python -m videostudio build engine/examples/demo/story.json --quality draft"
+  },
+  "keywords": [
+    "dsh",
+    "plugin",
+    "video",
+    "ffmpeg",
+    "pillow",
+    "storyboard",
+    "render"
+  ],
+  "author": "LIEH-SAD",
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LIEH-SAD/dsh-video-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/LIEH-SAD/dsh-video-studio/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

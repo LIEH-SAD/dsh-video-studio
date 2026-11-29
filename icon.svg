@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Video studio">
+  <rect width="256" height="256" rx="56" fill="#16150F"/>
+  <rect x="46" y="60" width="164" height="136" rx="12" fill="none" stroke="#F0EBDF" stroke-width="6"/>
+  <g fill="#F0EBDF">
+    <rect x="58" y="72" width="10" height="10" rx="2"/>
+    <rect x="58" y="100" width="10" height="10" rx="2"/>
+    <rect x="58" y="128" width="10" height="10" rx="2"/>
+    <rect x="58" y="156" width="10" height="10" rx="2"/>
+    <rect x="188" y="72" width="10" height="10" rx="2"/>
+    <rect x="188" y="100" width="10" height="10" rx="2"/>
+    <rect x="188" y="128" width="10" height="10" rx="2"/>
+    <rect x="188" y="156" width="10" height="10" rx="2"/>
+  </g>
+  <path d="M112 104 L156 128 L112 152 Z" fill="#C8603C"/>
+  <path d="M78 202 C 118 196, 150 206, 178 200" fill="none" stroke="#C8603C" stroke-width="6" stroke-linecap="round"/>
+</svg>

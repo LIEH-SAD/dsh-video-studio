@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "视频工作室",
+    "description": "把分镜 JSON 渲染成带混音的 MP4，并生成三张比例封面。",
+    "detail": "docs/DETAIL.md"
+  }
+}

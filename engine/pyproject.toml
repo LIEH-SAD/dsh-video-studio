@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "videostudio"
+version = "0.1.0"
+description = "Storyboard JSON to a finished 4K video, audio bed, and cover art."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-or-later" }
+authors = [{ name = "LIEH-SAD" }]
+keywords = ["video", "pillow", "ffmpeg", "storyboard", "dsh-plugin"]
+dependencies = [
+  "pillow>=10.0",
+  "numpy>=1.24",
+]
+
+[project.scripts]
+videostudio = "videostudio.cli:main"
+
+[tool.setuptools]
+packages = ["videostudio"]
+
+[tool.setuptools.package-data]
+videostudio = ["fonts/*"]

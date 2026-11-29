@@ -1,0 +1,7 @@
+# dsh-video-studio bundle patch.
+# Installed with: dsh plugin add <this directory>
+# The row mounts the Host plugin that registers the video_studio_* tools.
+- insert:
+    - id: video-studio
+      name: dsh-video-studio
+      config: {}
